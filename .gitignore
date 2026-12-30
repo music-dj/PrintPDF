@@ -1,0 +1,10 @@
+*
+!.gitignore
+!PrintPDF.cs
+!PrintPDF.ico
+!icon.png
+!build.ps1
+!setup.iss
+!README.md
+!verify.py
+!version.txt
